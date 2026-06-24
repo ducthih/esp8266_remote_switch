@@ -39,3 +39,7 @@ Dùng module ESP8266 (NodeMCU) để **bật PC từ xa**: ESP nhận lệnh qua
 
 - **Bảo mật TLS**: code dùng `setInsecure()` (bỏ qua xác thực certificate) cho đơn giản, chấp nhận rủi ro MITM trong mạng nhà tin cậy. Production nên nhúng CA cert + đồng bộ NTP.
 - Lệnh `ON` **không** gửi kèm cờ retain; ESP cũng tự xóa retained cũ khi reconnect để tránh vô tình nhấn nút nguồn lại sau mỗi lần kết nối lại.
+
+## License
+
+MIT — xem [LICENSE](LICENSE).
